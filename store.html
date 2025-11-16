@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kent Gaming PC Store</title>
+<style>
+  body {
+    font-family: 'Arial', sans-serif;
+    background: #0a0a0a;
+    color: #fff;
+    margin: 0;
+    padding: 0;
+  }
+  header {
+    text-align: center;
+    padding: 40px 0;
+    background: linear-gradient(90deg, #ff3c00, #ff0000);
+  }
+  header h1 {
+    font-size: 2.8em;
+    margin: 0;
+    letter-spacing: 2px;
+  }
+  header p {
+    font-size: 1.1em;
+    color: #eee;
+    margin-top: 10px;
+  }
+  .catalog {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 20px;
+    max-width: 1200px;
+    margin: auto;
+  }
+  .game-card {
+    background: #1a1a1a;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: center;
+    padding: 10px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    cursor: pointer;
+  }
+  .game-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px #ff3c00;
+  }
+  .game-card img {
+    width: 100%;
+    border-radius: 12px;
+  }
+  .game-card h2 {
+    margin: 10px 0 5px;
+    color: #ff3c00;
+    font-size: 1.2em;
+  }
+  .game-card p {
+    font-size: 0.9em;
+    color: #ccc;
+  }
+  .whatsapp-button {
+    display: block;
+    text-align: center;
+    margin: 30px auto;
+    padding: 15px 30px;
+    background: #25D366;
+    color: #fff;
+    font-size: 1.3em;
+    font-weight: bold;
+    border-radius: 50px;
+    text-decoration: none;
+    width: fit-content;
+    transition: background 0.2s;
+  }
+  .whatsapp-button:hover {
+    background: #1ebe57;
+  }
+  footer {
+    text-align: center;
+    padding: 15px;
+    background: #111;
+    color: #777;
+  }
+  .section-title {
+    text-align: center;
+    font-size: 2em;
+    margin: 40px 0 20px;
+    color: #ff3c00;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Kent Gaming PC Store</h1>
+  <p>Buy the hottest PC games and chat with us directly on WhatsApp!</p>
+</header>
+
+<h2 class="section-title">Popular PC Games</h2>
+<section class="catalog">
+  <div class="game-card" onclick="buyGame('FIFA 23')">
+    <img src="https://via.placeholder.com/200x250?text=FIFA+23" alt="FIFA 23">
+    <h2>FIFA 23</h2>
+    <p>Football Simulation</p>
+  </div>
+  <div class="game-card" onclick="buyGame('GTA V')">
+    <img src="https://via.placeholder.com/200x250?text=GTA+V" alt="GTA V">
+    <h2>GTA V</h2>
+    <p>Action / Open World</p>
+  </div>
+  <div class="game-card" onclick="buyGame('Cyberpunk 2077')">
+    <img src="https://via.placeholder.com/200x250?text=Cyberpunk+2077" alt="Cyberpunk 2077">
+    <h2>Cyberpunk 2077</h2>
+    <p>RPG / Futuristic</p>
+  </div>
+  <div class="game-card" onclick="buyGame('Elden Ring')">
+    <img src="https://via.placeholder.com/200x250?text=Elden+Ring" alt="Elden Ring">
+    <h2>Elden Ring</h2>
+    <p>Action RPG / Open World</p>
+  </div>
+  <div class="game-card" onclick="buyGame('Minecraft')">
+    <img src="https://via.placeholder.com/200x250?text=Minecraft" alt="Minecraft">
+    <h2>Minecraft</h2>
+    <p>Sandbox / Survival</p>
+  </div>
+  <div class="game-card" onclick="buyGame('Fortnite')">
+    <img src="https://via.placeholder.com/200x250?text=Fortnite" alt="Fortnite">
+    <h2>Fortnite</h2>
+    <p>Battle Royale</p>
+  </div>
+  <div class="game-card" onclick="buyGame('Call of Duty')">
+    <img src="https://via.placeholder.com/200x250?text=Call+of+Duty" alt="Call of Duty">
+    <h2>Call of Duty</h2>
+    <p>First-Person Shooter</p>
+  </div>
+  <div class="game-card" onclick="buyGame('Counter-Strike 2')">
+    <img src="https://via.placeholder.com/200x250?text=CS+2" alt="Counter-Strike 2">
+    <h2>Counter-Strike 2</h2>
+    <p>Competitive FPS</p>
+  </div>
+  <div class="game-card" onclick="buyGame('Baldur\'s Gate 3')">
+    <img src="https://via.placeholder.com/200x250?text=Baldur's+Gate+3" alt="Baldur's Gate 3">
+    <h2>Baldur's Gate 3</h2>
+    <p>RPG / Strategy</p>
+  </div>
+  <div class="game-card" onclick="buyGame('Black Myth: Wukong')">
+    <img src="https://via.placeholder.com/200x250?text=Black+Myth+Wukong" alt="Black Myth Wukong">
+    <h2>Black Myth: Wukong</h2>
+    <p>Action RPG</p>
+  </div>
+</section>
+
+<script>
+function buyGame(gameName) {
+  const whatsappNumber = "263712794139"; // Your number
+  const message = `Hi! I want to buy ${gameName} from Kent Gaming.`;
+  const url = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
+  window.open(url, "_blank");
+}
+</script>
+
+<footer>
+  &copy; 2025 Kent Gaming. All Rights Reserved.
+</footer>
+
+</body>
+</html>
